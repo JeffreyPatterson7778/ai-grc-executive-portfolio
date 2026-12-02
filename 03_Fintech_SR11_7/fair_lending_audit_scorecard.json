@@ -1,0 +1,40 @@
+{
+  "timestamp_utc": "2026-12-02T03:40:00.015342+00:00",
+  "sr11_7_validation_gate": "APPROVED_FOR_PRODUCTION",
+  "ecoa_fair_lending_audit": {
+    "reference_group_approval_rate": 0.68,
+    "protected_group_approval_rate": 0.58,
+    "disparate_impact_ratio": 0.8529,
+    "four_fifths_threshold": 0.8,
+    "ecoa_status": "PASS"
+  },
+  "fcra_explainability_sample": {
+    "adverse_action_notice_valid": true,
+    "principal_reasons": [
+      {
+        "rank": 1,
+        "feature": "revolving_utilization_ratio",
+        "shap_impact": -0.42,
+        "fcra_notice_text": "Proportion of loan balances to loan amounts is too high"
+      },
+      {
+        "rank": 2,
+        "feature": "debt_to_income_ratio",
+        "shap_impact": -0.31,
+        "fcra_notice_text": "Excessive obligations relative to verified income"
+      },
+      {
+        "rank": 3,
+        "feature": "credit_history_months",
+        "shap_impact": -0.14,
+        "fcra_notice_text": "Length of time accounts have been established"
+      },
+      {
+        "rank": 4,
+        "feature": "delinquency_12m_count",
+        "shap_impact": -0.09,
+        "fcra_notice_text": "Number of accounts with recent delinquency"
+      }
+    ]
+  }
+}

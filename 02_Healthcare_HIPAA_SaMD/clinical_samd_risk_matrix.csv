@@ -1,0 +1,5 @@
+Risk_ID,Clinical_Workflow,Regulatory_Citation,Hazard_Description,Technical_Control,HITL_Requirement,Residual_Risk
+HC-001,EHR Clinical Note Summarization,HIPAA 45 CFR 164.514,Unauthorized PHI leakage into LLM context window,Automated 18-identifier Safe Harbor redaction proxy,Clinician sign-off prior to EHR commit,LOW
+HC-002,Radiology Triage Flagging,FDA SaMD / PCCP,Model sensitivity drift across scanner hardware,Gated PCCP validation (< 2.0% drift threshold),Mandatory attending radiologist review (< 0.92 conf),LOW
+HC-003,Sepsis Early Warning Predictor,NIST AI RMF MEASURE 2.11,Demographic calibration bias across patient cohorts,Stratified subgroup AUROC parity audit (>= 0.85),Synchronous ICU nurse/physician alert,LOW
+HC-004,Discharge Medication Reconciliation,HIPAA 45 CFR 164.312,Hallucinated dosage instructions,Deterministic drug-interaction formulary cross-check,Pharmacist verification mandatory,LOW

@@ -1,0 +1,5 @@
+Model_ID,Model_Name,Risk_Tier,Applicable_Regulations,Validation_Frequency,Key_KRIs_Thresholds,Governance_Status
+FIN-MOD-01,Consumer Credit Underwriting XGBoost,Tier 1 (High),Fed SR 11-7 / ECOA / FCRA,Quarterly + Continuous PSI,Disparate Impact >= 0.80; PSI < 0.25,APPROVED
+FIN-MOD-02,FCRA Adverse Action SHAP Explainer,Tier 1 (High),FCRA / ECOA Reg B,Every Model Release,100% Monotonicity & Top-4 Reason Match,APPROVED
+FIN-MOD-03,AML Transaction Anomaly Detector,Tier 2 (Medium),BSA / AML / GLBA / SR 11-7,Semi-Annual,False Positive Rate <= 12%; Zero NPI Leak,APPROVED
+FIN-MOD-04,Wealth Advisory RAG Assistant,Tier 2 (Medium),GLBA Safeguards / SEC Reg BI,Monthly Drift Audit,Hallucination Rate < 0.5%; Tokenized NPI,APPROVED

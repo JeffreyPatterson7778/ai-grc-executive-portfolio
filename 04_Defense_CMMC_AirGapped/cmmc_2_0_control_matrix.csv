@@ -1,0 +1,6 @@
+Control_ID,Framework_Mapping,Control_Title,Air_Gapped_AI_Implementation,Automated_Verification_Method,Compliance_Status
+AC.L2-3.1.5,NIST 800-171 3.1.5,Least Privilege,Non-root container execution (UID 10001) & cap_drop ALL,cmmc_crypto_validator.py (Docker Inspect),COMPLIANT
+CM.L2-3.4.2,NIST 800-171 3.4.2,Security Configuration Settings,Immutable read_only root filesystem & tmpfs noexec,cmmc_crypto_validator.py (ReadonlyRootfs),COMPLIANT
+SI.L2-3.14.2,NIST 800-171 3.14.2,Malicious Code Protection,SHA-256 model digest gate & pickle deserialization scanner,cmmc_crypto_validator.py (SHA256 + Opcode Scan),COMPLIANT
+SC.L2-3.13.1,NIST 800-171 3.13.1,Boundary Protection,Zero-egress internal Docker bridge network (172.28.0.0/24),cmmc_crypto_validator.py (Network Audit),COMPLIANT
+IR.L2-3.6.1,NIST 800-171 3.6.1,Incident Handling,60-second API kill-switch & DFARS 72-hour DC3 reporting,CMMC_FedRAMP_Sovereign_Playbook.pdf Sec. 4,COMPLIANT

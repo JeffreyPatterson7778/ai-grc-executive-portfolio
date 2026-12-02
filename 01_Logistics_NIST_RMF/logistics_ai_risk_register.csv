@@ -1,0 +1,6 @@
+Risk_ID,Use_Case_Module,Risk_Category,NIST_AI_RMF_Function,EU_AI_Act_Article,ISO_42001_Control,Likelihood_1_5,Impact_1_5,Inherent_Risk_Score,Technical_Control_Mitigation,Residual_Risk_Status
+LOG-001,Autonomous Fleet Route Optimization,Concept & Weather Data Drift,MEASURE 2.6,Art. 9 (Risk Management),A.6.2.4,4,5,20,Real-time KL-divergence drift monitor with 15% soft-cap throttle,LOW (Controlled)
+LOG-002,Driver Fatigue & Telematics Scoring,Algorithmic Bias / Disparate Impact,MEASURE 2.11,Art. 10 (Data Governance),A.7.3,3,5,15,Pre-deployment Disparate Impact Ratio gate (>= 0.80 threshold),LOW (Controlled)
+LOG-003,Predictive Supply Chain Demand LLM,Prompt Injection / Vendor Data Leak,MANAGE 2.4,Art. 15 (Cybersecurity),A.8.4,4,4,16,Input semantic sanitization & role-based RAG context isolation,LOW (Controlled)
+LOG-004,Automated Customs & Hazmat Manifests,Hallucination / Regulatory Misclassification,MAP 5.1,Art. 14 (Human Oversight),A.9.3,3,5,15,Mandatory Human-in-the-Loop (HITL) sign-off for Class 1-9 Hazmat,LOW (Controlled)
+LOG-005,Dispatch API Gateway Outage / Runaway Loop,System Availability & Cascade Failure,MANAGE 4.1,Art. 15 (Robustness),A.10.2,2,5,10,120-second Hard Kill-Switch fallback to deterministic routing engine,LOW (Controlled)
