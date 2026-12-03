@@ -14,4 +14,3 @@ Bridging **25+ years of multi-site enterprise operations, P&L oversight ($180Mâ€
 ## Architecture & Five-Module Portfolio Overview
 The repository structures a 4-stage Policy-as-Code pipeline and five specialized compliance modules (Logistics/NIST RMF, Healthcare/HIPAA SaMD, Fintech/SR 11-7, Defense/CMMC Air-Gapped, and Enterprise Board Audit/TPRM) containing charters, risk matrices, and Python validation scripts.
 
-*(To view the complete Mermaid diagram, module breakdown table, and full `git` commit/push commands, reference the local markdown file template above.)*
