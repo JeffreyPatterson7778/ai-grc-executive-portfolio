@@ -2,4 +2,4 @@
 
 **Architect:** Jeffrey Patterson (UKAS Certified: ISO/IEC 42001, ISO/IEC 42006, ETSI EN 304 223)
 
-Click any `.pdf` file above for an inline browser preview, or click any native `.pptx`, `.xlsx`, or `.docx` file and select **View raw** to open in Microsoft Office with live formulas and full layouts.
+Click any numbered `.md` executive summary below to read it directly in your browser, or click any `.pptx`, `.xlsx`, or `.docx` file and select **View raw** to open the native Microsoft Office deliverable with live Excel formulas and full slide layouts.
