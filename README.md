@@ -2,7 +2,7 @@
 
 **Architect:** Jeffrey Patterson | **Location:** Costa Mesa, CA  
 **Credentials:** UKAS Accredited **ISO/IEC 42001** (AIMS), **ISO/IEC 42006** (AI Conformity Auditing), **ETSI EN 304 223** (AI Cybersecurity)  
-**Profiles:** [LinkedIn](https://linkedin.com) • [GitHub Portfolio](https://github.com) • [Hugging Face Hub](https://huggingface.co)
+**Profiles:** [LinkedIn](https://linkedin.com) • [GitHub Portfolio](https://github.com/JeffreyPatterson7778/ai-grc-executive-portfolio) • [Hugging Face Hub](https://huggingface.co/JeffreyPatterson7778)
 
 ---
 
