@@ -1,0 +1,9 @@
+{
+  "validator": "apex_mobility_drift_guard.py",
+  "framework": "NIST AI RMF 1.0 / EU AI Act / CCPA ADMT",
+  "fleet_scope": "45 Locations / 12,000 IoT Vehicles",
+  "disparate_impact_ratio": 0.87,
+  "kl_divergence_pct": 6.4,
+  "kill_switch_sla_sec": 120,
+  "status": "PASS"
+}

@@ -1,0 +1,9 @@
+{
+  "validator": "phi_redaction_hitl_validator.py",
+  "framework": "HIPAA Safe Harbor (18 Identifiers) / FDA SaMD PCCP",
+  "phi_identifiers_redacted": 18,
+  "model_confidence_score": 0.89,
+  "hitl_escalation_threshold": 0.92,
+  "hitl_triggered": true,
+  "status": "ESCALATED_TO_CLINICIAN"
+}

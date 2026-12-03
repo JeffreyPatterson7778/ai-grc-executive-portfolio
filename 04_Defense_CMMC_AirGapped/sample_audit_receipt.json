@@ -1,0 +1,8 @@
+{
+  "validator": "cmmc_crypto_validator.py",
+  "framework": "CMMC 2.0 Level 2 / NIST SP 800-171 / MITRE ATLAS",
+  "network_egress_ports_open": 0,
+  "sha256_weight_verified": true,
+  "fips_140_3_validated": true,
+  "status": "PASS"
+}

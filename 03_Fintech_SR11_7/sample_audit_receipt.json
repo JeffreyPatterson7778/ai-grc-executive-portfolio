@@ -1,0 +1,8 @@
+{
+  "validator": "ecoa_fair_lending_auditor.py",
+  "framework": "Federal Reserve SR 11-7 / ECOA / FCRA / GLBA",
+  "four_fifths_threshold": 0.8,
+  "observed_disparate_impact": 0.84,
+  "fcra_shap_reasons_generated": 4,
+  "status": "PASS"
+}
